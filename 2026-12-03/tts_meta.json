@@ -5,31 +5,27 @@
       "engine": "elevenlabs",
       "voice": "elevenlabs",
       "filename": "tts_idojaras.mp3",
-      "input_sha256": "ec4d6daf11058d8f5a01aa04f5f41efc3f1bb166b391dca0ee49595ec6fce543",
-      "audio_sha256": "ec8abf7f4e0c0ab795d0e8cb94ff86e03c809d1282fe987bee76026e4e4a7089",
-      "updated_at": "2026-12-03T08:05:55.757862"
+      "input_sha256": "a4e3b97c68e0f480df303d61ff0be9466d100673425dc4d11bdce947bbc9679e",
+      "audio_sha256": "c106afccf062bea8c9acae0c071829d9d04433eb5de36b4c5e012f061f32ceaf",
+      "updated_at": "2026-12-03T11:50:18.920558"
     },
     "piacok": {
-      "engine": "edge-tts",
-      "voice": "hu-HU-TamasNeural",
+      "engine": "elevenlabs",
+      "voice": "elevenlabs",
       "filename": "tts_piacok.mp3",
-      "input_sha256": "7eb9ac87f14f2ca9c039a36f995e2a626a17e08513817b999642dc77c84dc769",
-      "audio_sha256": "77ce63352c6a4ad951c8ac96beaa12f639b9cb6a0c4f501d64c73a30fd14ceeb",
-      "updated_at": "2026-12-03T08:11:20.599803",
-      "fallback_from": "elevenlabs",
-      "reason": "TimeoutError"
+      "input_sha256": "7ead74d75c89fc80071347c5edb312f5340894269f1551498668d394b000ef94",
+      "audio_sha256": "d47253a60a249a0d1a54ddc3f3fbeb506c3544c9b778ea700de8bf49b970a5a7",
+      "updated_at": "2026-12-03T11:52:57.007071"
     },
     "headlines": {
-      "engine": "edge-tts",
-      "voice": "hu-HU-TamasNeural",
+      "engine": "elevenlabs",
+      "voice": "elevenlabs",
       "filename": "tts_headlines.mp3",
-      "input_sha256": "3b92953c6807faf0656cb9011e6c5192b90ea3e55d8131358ad7ca1478fe39ce",
-      "audio_sha256": "06de4544a45383fb4685445ce450dc471f80b4b0c17810b15a7c60bede661d70",
-      "updated_at": "2026-12-03T08:16:24.612687",
-      "fallback_from": "elevenlabs",
-      "reason": "TimeoutError"
+      "input_sha256": "f29486546c8200c389e225f10d96a443c52cbe6a7ab5b41fe94baa3aa84e8326",
+      "audio_sha256": "9a798348724db15e3490707136fd81fcba11d2001a9cd23eac07ddae89e40f48",
+      "updated_at": "2026-12-03T11:55:16.184118"
     }
   },
-  "edge_tts_used": true,
-  "updated_at": "2026-12-03T08:16:24.612698"
+  "edge_tts_used": false,
+  "updated_at": "2026-12-03T11:55:16.184140"
 }
