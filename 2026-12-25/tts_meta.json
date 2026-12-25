@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-25",
+  "files": {
+    "idojaras": {
+      "engine": "elevenlabs",
+      "voice": "elevenlabs",
+      "filename": "tts_idojaras.mp3",
+      "input_sha256": "04f28b08688c086653c09ffaaf981649c29856740575437078518bef434aa050",
+      "audio_sha256": "8b32ef679f2e139c1cf2a4ed399309b30019a0e90816b0ab6c91b434214430c2",
+      "updated_at": "2026-12-25T08:21:01.810551"
+    },
+    "piacok": {
+      "engine": "elevenlabs",
+      "voice": "elevenlabs",
+      "filename": "tts_piacok.mp3",
+      "input_sha256": "6b32c5355152690161656e9727d8122ab8a9ebf149927b75e29cb9925a54d18e",
+      "audio_sha256": "209c4f51afa21fc189227f8858c74d582004c7bce69eddd96f2eea2b98d6007a",
+      "updated_at": "2026-12-25T08:22:18.410288"
+    },
+    "headlines": {
+      "engine": "elevenlabs",
+      "voice": "elevenlabs",
+      "filename": "tts_headlines.mp3",
+      "input_sha256": "c7f6eb91a92a04e85cb0b48373867e51bea58da10bdc0e88e22309215171e4d1",
+      "audio_sha256": "7824370f4d68707b8b6070b863acb95d2ee925adf15f641267dc234cab9121b8",
+      "updated_at": "2026-12-25T08:26:58.158641"
+    }
+  },
+  "edge_tts_used": false,
+  "updated_at": "2026-12-25T08:26:58.158671"
+}
