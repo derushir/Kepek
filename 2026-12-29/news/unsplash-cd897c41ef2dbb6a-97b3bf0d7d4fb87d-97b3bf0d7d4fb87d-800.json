@@ -1,0 +1,15 @@
+{
+  "image_source": "unsplash",
+  "image_origin": "unsplash",
+  "free_stock_license": {
+    "provider": "unsplash",
+    "source_page": "https://unsplash.com/photos/dM9s-LYLR6I",
+    "creator": "Lucas (Unsplash)"
+  },
+  "image_owner": "Lucas (Unsplash)",
+  "image_photographer": "Lucas (Unsplash)",
+  "derived_from": {
+    "source_sha256": "97b3bf0d7d4fb87dba2dd091d3e286ce76191e2edb6e827cfe84941a3ee7226d",
+    "transform": "webp_800"
+  }
+}

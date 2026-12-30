@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/airplane-flying-under-cloud-20303267/",
+    "asset_url": "https://images.pexels.com/photos/20303267/pexels-photo-20303267.jpeg",
+    "creator": "Александр Лич"
+  },
+  "image_owner": "Александр Лич",
+  "image_photographer": "Александр Лич",
+  "derived_from": {
+    "source_sha256": "40e92e75712ffc9b532c4676c6b05eb1919090098c8a0202fa7bbac177caf1fb",
+    "transform": "webp_800"
+  }
+}

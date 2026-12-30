@@ -1,0 +1,16 @@
+{
+  "image_source": "pixabay",
+  "image_origin": "pixabay",
+  "free_stock_license": {
+    "provider": "pixabay",
+    "source_page": "https://pixabay.com/photos/nature-outdoor-wallpaper-hd-4950726/",
+    "asset_url": "https://pixabay.com/get/g4be749cf6225b7053dfc62ed443a9f0e87f63571f779e8ddd96c63fd91bd0f649a4200da40d14c12388fa13ac9d80364f98ae6919e15cd01b30958d2befccac8_1280.jpg",
+    "creator": "picsbyjameslee"
+  },
+  "image_owner": "picsbyjameslee",
+  "image_photographer": "picsbyjameslee",
+  "derived_from": {
+    "source_sha256": "2ca7f49563a7eaf25ea6a0c06fd48911978d5ca6dbb862921fa160ac50371c88",
+    "transform": "webp_800"
+  }
+}

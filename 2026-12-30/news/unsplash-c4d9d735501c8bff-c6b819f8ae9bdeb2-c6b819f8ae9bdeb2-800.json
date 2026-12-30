@@ -1,0 +1,15 @@
+{
+  "image_source": "unsplash",
+  "image_origin": "unsplash",
+  "free_stock_license": {
+    "provider": "unsplash",
+    "source_page": "https://unsplash.com/photos/DFqP_SsmPY4",
+    "creator": "Miles Hill"
+  },
+  "image_owner": "Miles Hill",
+  "image_photographer": "Miles Hill",
+  "derived_from": {
+    "source_sha256": "c6b819f8ae9bdeb28649e64fa6c35bf31f3a63c1bcb986407fc6c002f97c762d",
+    "transform": "webp_800"
+  }
+}

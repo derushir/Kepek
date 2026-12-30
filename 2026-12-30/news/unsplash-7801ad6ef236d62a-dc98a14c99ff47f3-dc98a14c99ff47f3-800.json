@@ -1,0 +1,15 @@
+{
+  "image_source": "unsplash",
+  "image_origin": "unsplash",
+  "free_stock_license": {
+    "provider": "unsplash",
+    "source_page": "https://unsplash.com/photos/LHR6tUw8N34",
+    "creator": "{'id': 'OgfEudXUQEc', 'updated_at': '2026-10-05T09:14:49Z', 'username': 'djswingkid', 'name': 'Magnus Lunay', 'first_name': 'Magnus', 'last_name': 'Lunay', 'twitter_username': None, 'portfolio_url': None, 'bio': 'Daydreamer. Father. Lover of all things green and growing.', 'location': 'Stockholm', '"
+  },
+  "image_owner": "{'id': 'OgfEudXUQEc', 'updated_at': '2026-10-05T09:14:49Z', 'username': 'djswingkid', 'name': 'Magnus Lunay', 'first_name': 'Magnus', 'last_name': 'Lunay', 'twitter_username': None, 'portfolio_url': None, 'bio': 'Daydreamer. Father. Lover of all things green and growing.', 'location': 'Stockholm', '",
+  "image_photographer": "{'id': 'OgfEudXUQEc', 'updated_at': '2026-10-05T09:14:49Z', 'username': 'djswingkid', 'name': 'Magnus Lunay', 'first_name': 'Magnus', 'last_name': 'Lunay', 'twitter_username': None, 'portfolio_url': None, 'bio': 'Daydreamer. Father. Lover of all things green and growing.', 'location': 'Stockholm', '",
+  "derived_from": {
+    "source_sha256": "dc98a14c99ff47f3ef31ef04c41c65daae37c88cf658026d0f6ed4fa056a2bee",
+    "transform": "webp_800"
+  }
+}

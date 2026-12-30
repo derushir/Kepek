@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/colorful-bird-bathing-in-water-spray-33424872/",
+    "asset_url": "https://images.pexels.com/photos/33424872/pexels-photo-33424872.jpeg",
+    "creator": "Georg Wietschorke"
+  },
+  "image_owner": "Georg Wietschorke",
+  "image_photographer": "Georg Wietschorke",
+  "derived_from": {
+    "source_sha256": "27974ffd7e3bed0be6f67dde47467b3d2bd803a2666387ebf9a329207653445d",
+    "transform": "webp_800"
+  }
+}

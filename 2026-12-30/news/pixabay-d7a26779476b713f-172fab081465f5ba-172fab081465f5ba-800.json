@@ -1,0 +1,15 @@
+{
+  "image_source": "pixabay",
+  "image_origin": "pixabay",
+  "free_stock_license": {
+    "provider": "pixabay",
+    "source_page": "https://pixabay.com/photos/ship-army-navy-52320/",
+    "creator": "3382 (Pixabay)"
+  },
+  "image_owner": "3382 (Pixabay)",
+  "image_photographer": "3382 (Pixabay)",
+  "derived_from": {
+    "source_sha256": "172fab081465f5ba898cdf6f7ca2f19c044f7aa1f2e0367d975284a4f9a1c092",
+    "transform": "webp_800"
+  }
+}

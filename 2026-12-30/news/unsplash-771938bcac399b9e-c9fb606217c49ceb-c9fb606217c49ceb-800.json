@@ -1,0 +1,15 @@
+{
+  "image_source": "unsplash",
+  "image_origin": "unsplash",
+  "free_stock_license": {
+    "provider": "unsplash",
+    "source_page": "https://unsplash.com/photos/fywNaHQEGFQ",
+    "creator": "Autotrader UK (Unsplash)"
+  },
+  "image_owner": "Autotrader UK (Unsplash)",
+  "image_photographer": "Autotrader UK (Unsplash)",
+  "derived_from": {
+    "source_sha256": "c9fb606217c49ceb5fd7dc85e072ce9bb04097a4cc4fde2bc9a2f358e579f5a7",
+    "transform": "webp_800"
+  }
+}

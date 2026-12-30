@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/contemporary-skyscrapers-complex-in-commercial-district-of-modern-megapolis-7245368/",
+    "asset_url": "https://images.pexels.com/photos/7245368/pexels-photo-7245368.jpeg",
+    "creator": "Olga Lioncat"
+  },
+  "image_owner": "Olga Lioncat",
+  "image_photographer": "Olga Lioncat",
+  "derived_from": {
+    "source_sha256": "8b100de34cc172fab90f2a38793f8999b45a37408c7e4c3c9591b6b9436becdc",
+    "transform": "webp_800"
+  }
+}

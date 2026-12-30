@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/multiple-smartphones-displaying-app-updates-33521579/",
+    "creator": "Andrey Matveev"
+  },
+  "image_owner": "Andrey Matveev",
+  "image_photographer": "Andrey Matveev",
+  "derived_from": {
+    "source_sha256": "5ecd52d60c80dc31bd506ebdf7c4a5a0c29c1d4db210aa50601819de86e8e5a7",
+    "transform": "webp_800"
+  }
+}

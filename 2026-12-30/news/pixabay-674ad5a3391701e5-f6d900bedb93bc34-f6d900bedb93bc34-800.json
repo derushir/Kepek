@@ -1,0 +1,15 @@
+{
+  "image_source": "pixabay",
+  "image_origin": "pixabay",
+  "free_stock_license": {
+    "provider": "pixabay",
+    "source_page": "https://pixabay.com/photos/electric-car-charging-station-4276420/",
+    "creator": "stux"
+  },
+  "image_owner": "stux",
+  "image_photographer": "stux",
+  "derived_from": {
+    "source_sha256": "f6d900bedb93bc343a39f4064a78d56754153c4c558f73e47b4a4ac8eb3cb149",
+    "transform": "webp_800"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/pedicure-chair-in-beauty-salon-7195797/",
+    "asset_url": "https://images.pexels.com/photos/7195797/pexels-photo-7195797.jpeg",
+    "creator": "Max Vakhtbovych"
+  },
+  "image_owner": "Max Vakhtbovych",
+  "image_photographer": "Max Vakhtbovych",
+  "derived_from": {
+    "source_sha256": "916d037e9d87efeb50ff39570c18b779feafbd73f1bf7f7a9f7acdb5454372ef",
+    "transform": "webp_800"
+  }
+}
