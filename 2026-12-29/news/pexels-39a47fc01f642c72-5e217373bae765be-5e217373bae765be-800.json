@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/assorted-fruits-on-black-basket-8426380/",
+    "creator": "Leon Li"
+  },
+  "image_owner": "Leon Li",
+  "image_photographer": "Leon Li",
+  "derived_from": {
+    "source_sha256": "5e217373bae765be1425d041f963b99d44865b12830933a8687a7456c9f6d379",
+    "transform": "webp_800"
+  }
+}

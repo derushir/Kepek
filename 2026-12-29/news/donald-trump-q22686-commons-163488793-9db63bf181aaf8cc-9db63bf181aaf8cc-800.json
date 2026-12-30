@@ -1,0 +1,34 @@
+{
+  "image_origin": "wikimedia",
+  "wikimedia_commons": {
+    "title": "File:Donald Trump 2025 (cropped).jpg",
+    "is_p18": false,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Donald_Trump_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumburl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Donald_Trump_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 760,
+    "height": 1012,
+    "mime": "image/jpeg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_2025_(cropped).jpg",
+    "attribution": "The White House",
+    "attribution_required": false,
+    "changes": "Converted and resized for news display",
+    "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/202101414@N05/54442013054/\">https://www.flickr.com/photos/202101414@N05/54442013054/</a>",
+    "artist": "The White House",
+    "categories": "East Room (White House)|Executive Office of the President files|Extracted images|White House in April 2025|United States photographs taken on 2025-04-08|Photographs from the White House during the second Trump administration|Photographs by Daniel Torok|President Trump Participates in an Unleashing American Energy Executive Order Signing Event",
+    "description": "President Donald Trump signs executive actions to support the coal industry at an Unleashing American Energy Executive Order event, Tuesday, April 8, 2025, in the East Room of the White House. (Official White House Photo by Daniel Torok)",
+    "quality_score": 791,
+    "capture_date": "2025-04-08"
+  },
+  "image_credit": "Archív fotó (2025-04-08) · The White House",
+  "image_license": "Public domain",
+  "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "image_owner": "The White House; File:Donald Trump 2025 (cropped).jpg; https://commons.wikimedia.org/wiki/File:Donald_Trump_2025_(cropped).jpg; Public domain (https://creativecommons.org/publicdomain/mark/1.0/); Converted and resized for news display",
+  "image_photographer": "The White House",
+  "image_provider_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_2025_(cropped).jpg",
+  "derived_from": {
+    "source_sha256": "9db63bf181aaf8ccaf46a79c8b2c938c8f17f5904f28e00bf721cda2b7cf6aa0",
+    "transform": "webp_800"
+  }
+}

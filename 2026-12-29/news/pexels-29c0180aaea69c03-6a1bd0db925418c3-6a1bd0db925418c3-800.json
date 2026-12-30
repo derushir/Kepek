@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/people-riding-on-mini-truck-during-night-time-7100684/",
+    "creator": "Denniz Futalan"
+  },
+  "image_owner": "Denniz Futalan",
+  "image_photographer": "Denniz Futalan",
+  "derived_from": {
+    "source_sha256": "6a1bd0db925418c377d7520469abdca589785c8dd2ff33e70e26cdd5ddf9f8f6",
+    "transform": "webp_800"
+  }
+}

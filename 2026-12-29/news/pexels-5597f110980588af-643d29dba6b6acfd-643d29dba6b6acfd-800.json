@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/bmw-3-series-at-gas-station-at-night-20398056/",
+    "creator": "Kujtim Shabani"
+  },
+  "image_owner": "Kujtim Shabani",
+  "image_photographer": "Kujtim Shabani",
+  "derived_from": {
+    "source_sha256": "643d29dba6b6acfd65af37ddd6551f78f749c96b41b00d59b543c2e4c08f4f52",
+    "transform": "webp_800"
+  }
+}
