@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/close-up-of-computer-repair-tools-and-ram-module-35301163/",
+    "asset_url": "https://images.pexels.com/photos/35301163/pexels-photo-35301163.jpeg",
+    "creator": "Andrey Matveev"
+  },
+  "image_owner": "Andrey Matveev",
+  "image_photographer": "Andrey Matveev",
+  "derived_from": {
+    "source_sha256": "400cd85ca6eda5c192809cf984debc1f4721f44c2bef0688a76f65cf38231310",
+    "transform": "webp_800"
+  }
+}

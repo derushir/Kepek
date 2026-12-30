@@ -1,0 +1,15 @@
+{
+  "image_source": "pixabay",
+  "image_origin": "pixabay",
+  "free_stock_license": {
+    "provider": "pixabay",
+    "source_page": "https://pixabay.com/photos/building-regensburg-church-9366019/",
+    "creator": "Mylene2401 (Pixabay)"
+  },
+  "image_owner": "Mylene2401 (Pixabay)",
+  "image_photographer": "Mylene2401 (Pixabay)",
+  "derived_from": {
+    "source_sha256": "2c2d2f02f514e0c20d969550543c66d24ce22e3f3bfb4b58285110cf1aab4096",
+    "transform": "webp_800"
+  }
+}

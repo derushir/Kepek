@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/social-media-applications-in-a-smartphone-7634159/",
+    "creator": "Bastian Riccardi"
+  },
+  "image_owner": "Bastian Riccardi",
+  "image_photographer": "Bastian Riccardi",
+  "derived_from": {
+    "source_sha256": "8d979273df49d33b3269d34b128e75947ed0152ef521d051d4bc56d3a5cdca5f",
+    "transform": "webp_800"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/black-and-white-photo-of-a-bike-path-and-shadows-of-people-13517197/",
+    "creator": "The Humantra"
+  },
+  "image_owner": "The Humantra",
+  "image_photographer": "The Humantra",
+  "derived_from": {
+    "source_sha256": "683c2ffdd140716ce46c7f4bfae4e026f41191410b7c1712e14b75ea3be75603",
+    "transform": "webp_800"
+  }
+}

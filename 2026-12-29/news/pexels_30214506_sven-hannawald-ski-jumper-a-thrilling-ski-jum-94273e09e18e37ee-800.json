@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/dynamic-ski-jumper-in-blue-at-planica-30214506/",
+    "asset_url": "https://images.pexels.com/photos/30214506/pexels-photo-30214506.jpeg",
+    "creator": "Matej Bizjak"
+  },
+  "image_owner": "Matej Bizjak",
+  "image_photographer": "Matej Bizjak",
+  "derived_from": {
+    "source_sha256": "94273e09e18e37ee4f15aa4a407f13d41c4f4f7914e36cda669138e01fa1183c",
+    "transform": "webp_800"
+  }
+}

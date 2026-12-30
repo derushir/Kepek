@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/close-up-of-sk-hynix-dram-chips-on-circuit-board-38361204/",
+    "creator": "Adriano Ponte Abreu"
+  },
+  "image_owner": "Adriano Ponte Abreu",
+  "image_photographer": "Adriano Ponte Abreu",
+  "derived_from": {
+    "source_sha256": "344974696b84ed3fee430bd07a48a925e772c439979f77a617fb213f78ed2124",
+    "transform": "webp_800"
+  }
+}

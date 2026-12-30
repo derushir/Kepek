@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/14925512/",
+    "creator": "Valentin Angel Fernandez"
+  },
+  "image_owner": "Valentin Angel Fernandez",
+  "image_photographer": "Valentin Angel Fernandez",
+  "derived_from": {
+    "source_sha256": "47fbb03b103200dbedc02ce0328f32c1827591d699ef22e4231cc4ec440f5305",
+    "transform": "webp_800"
+  }
+}

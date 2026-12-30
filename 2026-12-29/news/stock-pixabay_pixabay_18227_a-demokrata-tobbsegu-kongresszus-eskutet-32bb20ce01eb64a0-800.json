@@ -1,0 +1,16 @@
+{
+  "image_source": "pixabay",
+  "image_origin": "pixabay",
+  "free_stock_license": {
+    "provider": "pixabay",
+    "source_page": "https://pixabay.com/photos/white-house-washington-dc-18227/",
+    "asset_url": "https://pixabay.com/get/g5f725e559432dde679844007bcc3300248116d82772ece38d69bea4501d42c9c0ad54b8a9e302b7817528083a5fd9d98_1280.jpg",
+    "creator": "PublicDomainPictures"
+  },
+  "image_owner": "PublicDomainPictures",
+  "image_photographer": "PublicDomainPictures",
+  "derived_from": {
+    "source_sha256": "32bb20ce01eb64a03127105efdb09fb307af1e3d1d11e2ef228677a2b5970f0e",
+    "transform": "webp_800"
+  }
+}

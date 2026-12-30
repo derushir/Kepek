@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/tattooed-arm-holding-a-katana-sword-39630000/",
+    "asset_url": "https://images.pexels.com/photos/39630000/pexels-photo-39630000.jpeg",
+    "creator": "Breno Cardoso"
+  },
+  "image_owner": "Breno Cardoso",
+  "image_photographer": "Breno Cardoso",
+  "derived_from": {
+    "source_sha256": "b6750c3ab1ddaa8235ec1871e74350a564256981d115b58ac8fb98ebddcb43be",
+    "transform": "webp_800"
+  }
+}
