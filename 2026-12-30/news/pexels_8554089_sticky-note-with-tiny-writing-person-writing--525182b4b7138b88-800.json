@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/a-person-writing-on-a-sticky-note-8554089/",
+    "asset_url": "https://images.pexels.com/photos/8554089/pexels-photo-8554089.jpeg",
+    "creator": "kaboompics"
+  },
+  "image_owner": "kaboompics",
+  "image_photographer": "kaboompics",
+  "derived_from": {
+    "source_sha256": "525182b4b7138b880cf2bb0846935323e75ff82b718993ec978251dec4ca75aa",
+    "transform": "webp_800"
+  }
+}

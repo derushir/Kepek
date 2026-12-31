@@ -1,0 +1,15 @@
+{
+  "image_source": "pixabay",
+  "image_origin": "pixabay",
+  "free_stock_license": {
+    "provider": "pixabay",
+    "source_page": "https://pixabay.com/photos/warships-ships-combat-ships-usa-1017/",
+    "creator": "Defence-Imagery (Pixabay)"
+  },
+  "image_owner": "Defence-Imagery (Pixabay)",
+  "image_photographer": "Defence-Imagery (Pixabay)",
+  "derived_from": {
+    "source_sha256": "9064d3096f753d8f23c762e0daa6d2409259d4ae5ad36e207866a6e8ac7375dd",
+    "transform": "webp_800"
+  }
+}

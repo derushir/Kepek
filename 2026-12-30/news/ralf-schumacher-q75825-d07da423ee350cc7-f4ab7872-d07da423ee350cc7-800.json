@@ -1,0 +1,43 @@
+{
+  "image_origin": "wikimedia",
+  "wikimedia_commons": {
+    "title": "File:Ralf Schumacher, 2016.png",
+    "is_p18": true,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Ralf_Schumacher%2C_2016.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Ralf_Schumacher%2C_2016.png/1920px-Ralf_Schumacher%2C_2016.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2931,
+    "height": 3953,
+    "mime": "image/png",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Ralf_Schumacher,_2016.png",
+    "attribution": "9EkieraM1",
+    "attribution_required": true,
+    "changes": "Converted and resized for news display",
+    "credit": "<a href=\"//commons.wikimedia.org/wiki/File:Ralf_Schuhmacher.jpg\" class=\"mw-redirect\" title=\"File:Ralf Schuhmacher.jpg\">File:Ralf_Schuhmacher.jpg</a>",
+    "artist": "9EkieraM1",
+    "categories": "Formula One drivers from Germany|Extracted images|Ralf Schumacher in 2016",
+    "description": "Ralf Schumacher in 2016. Du willst wissen wie viel dein Auto wert ist?",
+    "quality_score": 1440,
+    "capture_date": "2016-11-27",
+    "file_captions": {
+      "de": "Du willst wissen wie viel dein Auto wert ist?"
+    },
+    "depicts": [
+      "Q75825"
+    ],
+    "prominent_depicts": [
+      "Q75825"
+    ]
+  },
+  "image_credit": "Archív fotó (2016-11-27) · 9EkieraM1; File:Ralf Schumacher, 2016.png; https://commons.wikimedia.org/wiki/File:Ralf_Schumacher,_2016.png; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); Converted and resized for news display",
+  "image_license": "CC BY-SA 4.0",
+  "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "image_owner": "9EkieraM1; File:Ralf Schumacher, 2016.png; https://commons.wikimedia.org/wiki/File:Ralf_Schumacher,_2016.png; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); Converted and resized for news display",
+  "image_photographer": "9EkieraM1",
+  "image_provider_page": "https://commons.wikimedia.org/wiki/File:Ralf_Schumacher,_2016.png",
+  "derived_from": {
+    "source_sha256": "d07da423ee350cc7fc3f449f6e13676d453b19f59fd1149c632cfbc495f527e2",
+    "transform": "webp_800"
+  }
+}

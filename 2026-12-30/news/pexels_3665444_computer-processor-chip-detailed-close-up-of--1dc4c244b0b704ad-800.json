@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/gold-and-black-box-on-white-table-3665444/",
+    "asset_url": "https://images.pexels.com/photos/3665444/pexels-photo-3665444.jpeg",
+    "creator": "Jeremy Waterhouse"
+  },
+  "image_owner": "Jeremy Waterhouse",
+  "image_photographer": "Jeremy Waterhouse",
+  "derived_from": {
+    "source_sha256": "1dc4c244b0b704ad8295e9f1abf6cdd66ff4b43674503dd7444e53471c37c5f9",
+    "transform": "webp_800"
+  }
+}

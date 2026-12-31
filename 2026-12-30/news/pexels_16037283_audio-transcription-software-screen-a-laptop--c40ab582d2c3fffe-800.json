@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/open-laptop-on-desk-16037283/",
+    "asset_url": "https://images.pexels.com/photos/16037283/pexels-photo-16037283.jpeg",
+    "creator": "Hatice Baran"
+  },
+  "image_owner": "Hatice Baran",
+  "image_photographer": "Hatice Baran",
+  "derived_from": {
+    "source_sha256": "c40ab582d2c3fffebda59d3e1987c3bf30e68de70eb85086e2117289ba53497c",
+    "transform": "webp_800"
+  }
+}

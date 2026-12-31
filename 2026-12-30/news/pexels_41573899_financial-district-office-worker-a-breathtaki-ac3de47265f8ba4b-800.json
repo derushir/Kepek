@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/stunning-skyscrapers-in-new-york-city-skyline-41573899/",
+    "asset_url": "https://images.pexels.com/photos/41573899/pexels-photo-41573899.jpeg",
+    "creator": "Rob Gonzalez"
+  },
+  "image_owner": "Rob Gonzalez",
+  "image_photographer": "Rob Gonzalez",
+  "derived_from": {
+    "source_sha256": "ac3de47265f8ba4b793e32bc7e273b4571aec260754b8adc0e0a3c4e37306828",
+    "transform": "webp_800"
+  }
+}

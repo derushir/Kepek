@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/dynamic-horse-racing-scene-showcasing-jockeys-31171138/",
+    "asset_url": "https://images.pexels.com/photos/31171138/pexels-photo-31171138.jpeg",
+    "creator": "@coldbeer"
+  },
+  "image_owner": "@coldbeer",
+  "image_photographer": "@coldbeer",
+  "derived_from": {
+    "source_sha256": "0960ee8d0f952518528d3d2b469aad583f1d94d64bf3cebde5cbb18875634b06",
+    "transform": "webp_800"
+  }
+}

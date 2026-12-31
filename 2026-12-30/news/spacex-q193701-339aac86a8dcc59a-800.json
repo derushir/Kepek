@@ -1,0 +1,33 @@
+{
+  "image_origin": "wikimedia",
+  "wikimedia_commons": {
+    "title": "File:SpaceX Crew Dragon (More cropped).jpg",
+    "is_p18": true,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/SpaceX_Crew_Dragon_%28More_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/SpaceX_Crew_Dragon_%28More_cropped%29.jpg/1920px-SpaceX_Crew_Dragon_%28More_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4232,
+    "height": 2821,
+    "mime": "image/jpeg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_page": "https://commons.wikimedia.org/wiki/File:SpaceX_Crew_Dragon_(More_cropped).jpg",
+    "attribution": "NASA/SpaceX",
+    "attribution_required": false,
+    "changes": "Converted and resized for news display",
+    "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/nasakennedy/42840169205/\">https://www.flickr.com/photos/nasakennedy/42840169205/</a>",
+    "artist": "NASA/SpaceX",
+    "categories": "PD NASA|Items with disputed copyright information|Images with extracted images|Media by SpaceX|Files from NASA Kennedy Flickr stream|Files from NASA with known IDs|Illustrations of Crew Dragon",
+    "description": "In this illustration, a SpaceX Crew Dragon spacecraft approaches the International Space Station for docking. NASA is partnering with Boeing and SpaceX to build a new generation of human-rated spacecraft capable of taking astronauts to the station and expanding research opportunities in orbit. SpaceX's upcoming Demo-1 flight test is part of NASA’s Commercial Crew Transportation Capability contract with the goal of returning human spaceflight launch capabilities to the United States.",
+    "quality_score": 1550
+  },
+  "image_credit": "NASA/SpaceX",
+  "image_license": "Public domain",
+  "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "image_owner": "NASA/SpaceX; File:SpaceX Crew Dragon (More cropped).jpg; https://commons.wikimedia.org/wiki/File:SpaceX_Crew_Dragon_(More_cropped).jpg; Public domain (https://creativecommons.org/publicdomain/mark/1.0/); Converted and resized for news display",
+  "image_photographer": "NASA/SpaceX",
+  "image_provider_page": "https://commons.wikimedia.org/wiki/File:SpaceX_Crew_Dragon_(More_cropped).jpg",
+  "derived_from": {
+    "source_sha256": "339aac86a8dcc59a24826d775e05fcd5913c9127fec0f930317df7a43f36730f",
+    "transform": "webp_800"
+  }
+}

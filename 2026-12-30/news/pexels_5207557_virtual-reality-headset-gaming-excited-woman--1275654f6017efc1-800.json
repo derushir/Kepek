@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/a-woman-using-virtual-reality-goggles-5207557/",
+    "asset_url": "https://images.pexels.com/photos/5207557/pexels-photo-5207557.jpeg",
+    "creator": "kaboompics"
+  },
+  "image_owner": "kaboompics",
+  "image_photographer": "kaboompics",
+  "derived_from": {
+    "source_sha256": "1275654f6017efc160237a43391c9c855365a6bd3782fdc34e0d9ff7ea44475f",
+    "transform": "webp_800"
+  }
+}
