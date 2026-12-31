@@ -1,0 +1,15 @@
+{
+  "image_source": "unsplash",
+  "image_origin": "unsplash",
+  "free_stock_license": {
+    "provider": "unsplash",
+    "source_page": "https://unsplash.com/photos/RWwaf60fw0w",
+    "creator": "Lilian Do Khac"
+  },
+  "image_owner": "Lilian Do Khac",
+  "image_photographer": "Lilian Do Khac",
+  "derived_from": {
+    "source_sha256": "dd227106d34cbef693fcb0944bef25c37486ec0ae33f101f4f23d3c1fddb979b",
+    "transform": "webp_800"
+  }
+}

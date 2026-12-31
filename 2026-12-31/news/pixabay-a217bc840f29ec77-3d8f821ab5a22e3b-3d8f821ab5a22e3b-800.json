@@ -1,0 +1,15 @@
+{
+  "image_source": "pixabay",
+  "image_origin": "pixabay",
+  "free_stock_license": {
+    "provider": "pixabay",
+    "source_page": "https://pixabay.com/photos/take-down-my-photo-5200034/",
+    "creator": "seankommer (Pixabay)"
+  },
+  "image_owner": "seankommer (Pixabay)",
+  "image_photographer": "seankommer (Pixabay)",
+  "derived_from": {
+    "source_sha256": "3d8f821ab5a22e3bf010c54bdcde4fa8c251661ab99d53cc7af4800f826660dd",
+    "transform": "webp_800"
+  }
+}

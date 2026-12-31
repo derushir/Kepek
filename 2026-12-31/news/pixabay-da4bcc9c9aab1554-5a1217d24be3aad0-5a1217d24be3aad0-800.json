@@ -1,0 +1,15 @@
+{
+  "image_source": "pixabay",
+  "image_origin": "pixabay",
+  "free_stock_license": {
+    "provider": "pixabay",
+    "source_page": "https://pixabay.com/photos/apple-monitor-desk-imac-office-407122/",
+    "creator": "SplitShire (Pixabay)"
+  },
+  "image_owner": "SplitShire (Pixabay)",
+  "image_photographer": "SplitShire (Pixabay)",
+  "derived_from": {
+    "source_sha256": "5a1217d24be3aad0637d24c3c5d2b0f066d6174108afdbd0d8b7e821da932b2e",
+    "transform": "webp_800"
+  }
+}

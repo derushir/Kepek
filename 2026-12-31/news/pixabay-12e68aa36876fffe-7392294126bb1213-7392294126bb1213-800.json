@@ -1,0 +1,15 @@
+{
+  "image_source": "pixabay",
+  "image_origin": "pixabay",
+  "free_stock_license": {
+    "provider": "pixabay",
+    "source_page": "https://pixabay.com/photos/aisle-background-buy-clean-food-3105629/",
+    "creator": "igorovsyannykov (Pixabay)"
+  },
+  "image_owner": "igorovsyannykov (Pixabay)",
+  "image_photographer": "igorovsyannykov (Pixabay)",
+  "derived_from": {
+    "source_sha256": "7392294126bb1213c69b8974eb347643e8f05a4008f76f53c562ae6d0ccd92ca",
+    "transform": "webp_800"
+  }
+}

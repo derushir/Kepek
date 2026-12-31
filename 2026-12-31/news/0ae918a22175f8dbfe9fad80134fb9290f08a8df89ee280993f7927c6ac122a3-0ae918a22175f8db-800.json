@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/black-and-white-photo-of-police-line-in-protest-36403035/",
+    "asset_url": "https://images.pexels.com/photos/36403035/pexels-photo-36403035.jpeg",
+    "creator": "Mico Medel"
+  },
+  "image_owner": "Mico Medel",
+  "image_photographer": "Mico Medel",
+  "derived_from": {
+    "source_sha256": "0ae918a22175f8dbfe9fad80134fb9290f08a8df89ee280993f7927c6ac122a3",
+    "transform": "webp_800"
+  }
+}

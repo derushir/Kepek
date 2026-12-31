@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/iphone-smartphone-app-i-os-5417844/",
+    "asset_url": "https://images.pexels.com/photos/5417844/pexels-photo-5417844.jpeg",
+    "creator": "Brett Jordan"
+  },
+  "image_owner": "Brett Jordan",
+  "image_photographer": "Brett Jordan",
+  "derived_from": {
+    "source_sha256": "a7373022b75f39eaf164ad479a3b74c93655a0285834480200b9fee9fdf82258",
+    "transform": "webp_800"
+  }
+}

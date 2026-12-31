@@ -1,0 +1,15 @@
+{
+  "image_source": "pixabay",
+  "image_origin": "pixabay",
+  "free_stock_license": {
+    "provider": "pixabay",
+    "source_page": "https://pixabay.com/photos/football-quarterback-sport-player-67701/",
+    "creator": "WikiImages (Pixabay)"
+  },
+  "image_owner": "WikiImages (Pixabay)",
+  "image_photographer": "WikiImages (Pixabay)",
+  "derived_from": {
+    "source_sha256": "c91784ed0b1b517408fd7ddb7c79723c44d801f04f036ef1649b13714f9948b0",
+    "transform": "webp_800"
+  }
+}

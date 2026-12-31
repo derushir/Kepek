@@ -1,0 +1,15 @@
+{
+  "image_source": "unsplash",
+  "image_origin": "unsplash",
+  "free_stock_license": {
+    "provider": "unsplash",
+    "source_page": "https://unsplash.com/photos/3KgSopqBgYI",
+    "creator": "Vitaly Gariev (Unsplash)"
+  },
+  "image_owner": "Vitaly Gariev (Unsplash)",
+  "image_photographer": "Vitaly Gariev (Unsplash)",
+  "derived_from": {
+    "source_sha256": "11ee6d5a63690888f114c6ba85ce37bdae806ec4612791c868b9e3caf5582da3",
+    "transform": "webp_800"
+  }
+}

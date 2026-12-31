@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/nfl-game-at-at-t-stadium-in-arlington-39590563/",
+    "creator": "Terrance Barksdale"
+  },
+  "image_owner": "Terrance Barksdale",
+  "image_photographer": "Terrance Barksdale",
+  "derived_from": {
+    "source_sha256": "afcb08c2e76344918865d74841f8f4ca47a71cae760b931ab360c35e3139c323",
+    "transform": "webp_800"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/a-digital-thermometer-on-a-wall-17043390/",
+    "creator": "i-SENS, USA"
+  },
+  "image_owner": "i-SENS, USA",
+  "image_photographer": "i-SENS, USA",
+  "derived_from": {
+    "source_sha256": "6d90f0731c915cf5bc9f0200220f17570e1afaff420517f9e9b76396a3bd2b01",
+    "transform": "webp_800"
+  }
+}

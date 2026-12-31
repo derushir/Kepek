@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/couple-lying-down-6803607/",
+    "asset_url": "https://images.pexels.com/photos/6803607/pexels-photo-6803607.jpeg",
+    "creator": "Boris Pavlikovsky"
+  },
+  "image_owner": "Boris Pavlikovsky",
+  "image_photographer": "Boris Pavlikovsky",
+  "derived_from": {
+    "source_sha256": "7a5e30b48fee13d177b5d1c6aa1eeba10011d1f6bdcc0661ece310ff405c20b7",
+    "transform": "webp_800"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/gold-and-banknotes-16055829/",
+    "creator": "Robert Lens"
+  },
+  "image_owner": "Robert Lens",
+  "image_photographer": "Robert Lens",
+  "derived_from": {
+    "source_sha256": "5928b69a36774b81a20da9c6ead394c48edc7268a98e915bcb00e4eb9e3d7e8d",
+    "transform": "webp_800"
+  }
+}

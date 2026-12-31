@@ -1,0 +1,15 @@
+{
+  "image_source": "unsplash",
+  "image_origin": "unsplash",
+  "free_stock_license": {
+    "provider": "unsplash",
+    "source_page": "https://unsplash.com/photos/fVEwdR-aPbw",
+    "creator": "Brett Jordan (Unsplash)"
+  },
+  "image_owner": "Brett Jordan (Unsplash)",
+  "image_photographer": "Brett Jordan (Unsplash)",
+  "derived_from": {
+    "source_sha256": "593a909182065a12b0268f1370c1913a1da5bc969015e109b152e8412d5c84f5",
+    "transform": "webp_800"
+  }
+}

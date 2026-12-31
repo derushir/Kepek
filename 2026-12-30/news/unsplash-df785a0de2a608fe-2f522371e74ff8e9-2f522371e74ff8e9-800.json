@@ -1,0 +1,15 @@
+{
+  "image_source": "unsplash",
+  "image_origin": "unsplash",
+  "free_stock_license": {
+    "provider": "unsplash",
+    "source_page": "https://unsplash.com/photos/VAjKH2swQfE",
+    "creator": "Branden Ryba (Unsplash)"
+  },
+  "image_owner": "Branden Ryba (Unsplash)",
+  "image_photographer": "Branden Ryba (Unsplash)",
+  "derived_from": {
+    "source_sha256": "2f522371e74ff8e99f2556a95adef0e3c450d8b9ce03d3032370e63f0cbf919a",
+    "transform": "webp_800"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/sydney-harbor-new-year-s-eve-fireworks-celebration-35650730/",
+    "asset_url": "https://images.pexels.com/photos/35650730/pexels-photo-35650730.jpeg",
+    "creator": "天玑 不器"
+  },
+  "image_owner": "天玑 不器",
+  "image_photographer": "天玑 不器",
+  "derived_from": {
+    "source_sha256": "bd7bf4824ceb579f07924d311075f5d60c3273d53a2ad6b8fa7189d97c4aca59",
+    "transform": "webp_800"
+  }
+}

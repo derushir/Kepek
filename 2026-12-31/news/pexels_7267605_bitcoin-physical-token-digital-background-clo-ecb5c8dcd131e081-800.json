@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/crypto-coins-on-black-blur-background-7267605/",
+    "asset_url": "https://images.pexels.com/photos/7267605/pexels-photo-7267605.jpeg",
+    "creator": "DS stories"
+  },
+  "image_owner": "DS stories",
+  "image_photographer": "DS stories",
+  "derived_from": {
+    "source_sha256": "ecb5c8dcd131e08134e3d33d321f58ae051d0e113389a35b476d97fddd99fbef",
+    "transform": "webp_800"
+  }
+}

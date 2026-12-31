@@ -1,0 +1,15 @@
+{
+  "image_source": "unsplash",
+  "image_origin": "unsplash",
+  "free_stock_license": {
+    "provider": "unsplash",
+    "source_page": "https://unsplash.com/photos/N99LaJLZEHs",
+    "creator": "Illia Horokhovsky (Unsplash)"
+  },
+  "image_owner": "Illia Horokhovsky (Unsplash)",
+  "image_photographer": "Illia Horokhovsky (Unsplash)",
+  "derived_from": {
+    "source_sha256": "026e145a04b720c8d8433f28407d99f328675be0505ff616055eaa1d330f153d",
+    "transform": "webp_800"
+  }
+}

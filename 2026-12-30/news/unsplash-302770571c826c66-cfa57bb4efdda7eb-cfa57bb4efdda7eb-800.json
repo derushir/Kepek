@@ -1,0 +1,15 @@
+{
+  "image_source": "unsplash",
+  "image_origin": "unsplash",
+  "free_stock_license": {
+    "provider": "unsplash",
+    "source_page": "https://unsplash.com/photos/Tk9m_HP4rgQ",
+    "creator": "Adem AY"
+  },
+  "image_owner": "Adem AY",
+  "image_photographer": "Adem AY",
+  "derived_from": {
+    "source_sha256": "cfa57bb4efdda7ebb067946ee92620800bdad73dca937b06f699a013894446b2",
+    "transform": "webp_800"
+  }
+}

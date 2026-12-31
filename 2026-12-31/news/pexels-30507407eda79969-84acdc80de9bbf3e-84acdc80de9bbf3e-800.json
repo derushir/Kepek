@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/elderly-couple-managing-finances-at-home-39191076/",
+    "creator": "Vitaly Gariev"
+  },
+  "image_owner": "Vitaly Gariev",
+  "image_photographer": "Vitaly Gariev",
+  "derived_from": {
+    "source_sha256": "84acdc80de9bbf3eb27595aee727f857ce1b457f8ae3d5a4edfdcc4d2ad8dc58",
+    "transform": "webp_800"
+  }
+}
