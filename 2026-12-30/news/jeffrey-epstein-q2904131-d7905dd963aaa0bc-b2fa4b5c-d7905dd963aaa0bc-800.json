@@ -1,0 +1,37 @@
+{
+  "image_origin": "wikimedia",
+  "wikimedia_commons": {
+    "title": "File:A mosaic of Jeffrey Epstein's released files.jpg",
+    "is_p18": false,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/A_mosaic_of_Jeffrey_Epstein%27s_released_files.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumburl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/A_mosaic_of_Jeffrey_Epstein%27s_released_files.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1054,
+    "height": 819,
+    "mime": "image/jpeg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_page": "https://commons.wikimedia.org/wiki/File:A_mosaic_of_Jeffrey_Epstein%27s_released_files.jpg",
+    "attribution": "FBI Records: The Vault",
+    "attribution_required": false,
+    "changes": "Converted and resized for news display",
+    "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://vault.fbi.gov/jeffrey-epstein\">https://vault.fbi.gov/jeffrey-epstein</a>",
+    "artist": "FBI Records: The Vault",
+    "categories": "PD US Government|Jeffrey Epstein|CC-PD-Mark|PD-USGov missing SDC copyright status",
+    "description": "Some visual files released by Jeffrey Epstein; most of the information is censored for security reasons",
+    "quality_score": 507,
+    "capture_date": "2007",
+    "file_captions": {
+      "en": "Some visual files released by Jeffrey Epstein; most of the information is censored for security reasons"
+    }
+  },
+  "image_credit": "Archív fotó (2007) · FBI Records: The Vault",
+  "image_license": "Public domain",
+  "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "image_owner": "FBI Records: The Vault; File:A mosaic of Jeffrey Epstein's released files.jpg; https://commons.wikimedia.org/wiki/File:A_mosaic_of_Jeffrey_Epstein%27s_released_files.jpg; Public domain (https://creativecommons.org/publicdomain/mark/1.0/); Converted and resized for news display",
+  "image_photographer": "FBI Records: The Vault",
+  "image_provider_page": "https://commons.wikimedia.org/wiki/File:A_mosaic_of_Jeffrey_Epstein%27s_released_files.jpg",
+  "derived_from": {
+    "source_sha256": "d7905dd963aaa0bc2590d3ec021b9888ba63a4bf750724f367bbfcc9693482ae",
+    "transform": "webp_800"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "image_origin": "pixabay",
+  "free_stock_license": {
+    "provider": "pixabay",
+    "source_page": "https://pixabay.com/photos/computer-pc-inside-hardware-2162153/",
+    "asset_url": "https://pixabay.com/get/gd9705250cf43357f1f4fb2d5240efacb1853dd7ad9361d6b3f1bdfe172f6665f478ab358b7851b65ad3fdb4dd6735142261bba9470abe84527e98ee64d617a4c_1280.jpg",
+    "creator": "andreas160578"
+  },
+  "image_owner": "andreas160578",
+  "image_photographer": "andreas160578",
+  "derived_from": {
+    "source_sha256": "16df9148b1de209163b6866f92d1a0d7c4b5683ecd5b91772743f1706cbf0743",
+    "transform": "webp_800"
+  }
+}

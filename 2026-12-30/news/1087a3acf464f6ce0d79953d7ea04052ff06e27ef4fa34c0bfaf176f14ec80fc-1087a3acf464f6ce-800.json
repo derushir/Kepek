@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/a-person-playing-dj-mixer-7715596/",
+    "asset_url": "https://images.pexels.com/photos/7715596/pexels-photo-7715596.jpeg?auto=compress&cs=tinysrgb&w=1440",
+    "creator": "Alena Darmel"
+  },
+  "image_owner": "Alena Darmel",
+  "image_photographer": "Alena Darmel",
+  "derived_from": {
+    "source_sha256": "1087a3acf464f6ce0d79953d7ea04052ff06e27ef4fa34c0bfaf176f14ec80fc",
+    "transform": "webp_800"
+  }
+}

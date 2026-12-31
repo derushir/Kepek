@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/woman-in-a-telephone-box-14633022/",
+    "creator": "Mo & Josh Walker"
+  },
+  "image_owner": "Mo & Josh Walker",
+  "image_photographer": "Mo & Josh Walker",
+  "derived_from": {
+    "source_sha256": "d5b71c01122933aff66aa6a1c386f3a290ad230d1350b9b4983099c62c66d362",
+    "transform": "webp_800"
+  }
+}

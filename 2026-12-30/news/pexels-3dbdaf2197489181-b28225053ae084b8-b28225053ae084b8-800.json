@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/black-flat-screen-tv-turned-on-showing-man-in-black-shirt-5202917/",
+    "creator": "kaboompics"
+  },
+  "image_owner": "kaboompics",
+  "image_photographer": "kaboompics",
+  "derived_from": {
+    "source_sha256": "b28225053ae084b8c6bed6f477d936ffe26bc8f8ee70b11817d09385f6dceeda",
+    "transform": "webp_800"
+  }
+}

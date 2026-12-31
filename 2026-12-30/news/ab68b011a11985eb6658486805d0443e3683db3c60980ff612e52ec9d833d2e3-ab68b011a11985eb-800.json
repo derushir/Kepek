@@ -1,0 +1,34 @@
+{
+  "image_origin": "wikimedia",
+  "wikimedia_commons": {
+    "title": "File:Exposition Super-héros & Cie. L'art des comics Marvel 2.jpg",
+    "is_p18": false,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Exposition_Super-h%C3%A9ros_%26_Cie._L%27art_des_comics_Marvel_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Exposition_Super-h%C3%A9ros_%26_Cie._L%27art_des_comics_Marvel_2.jpg/1920px-Exposition_Super-h%C3%A9ros_%26_Cie._L%27art_des_comics_Marvel_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4496,
+    "height": 2978,
+    "mime": "image/jpeg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Exposition_Super-h%C3%A9ros_%26_Cie._L%27art_des_comics_Marvel_2.jpg",
+    "attribution": "Cité de la BD",
+    "attribution_required": true,
+    "changes": "Converted and resized for news display",
+    "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+    "artist": "Cité de la BD",
+    "categories": "Marvel Comics|CIBDI|Covers of comic books|Self-published work",
+    "description": "Exposition Super-héros &amp; Cie. L'art des comics Marvel 2",
+    "quality_score": 650,
+    "capture_date": "2024-07-17"
+  },
+  "image_credit": "Archív fotó (2024-07-17) · Cité de la BD; File:Exposition Super-héros & Cie. L'art des comics Marvel 2.jpg; https://commons.wikimedia.org/wiki/File:Exposition_Super-h%C3%A9ros_%26_Cie._L%27art_des_comics_Marvel_2.jpg; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); Converted and resized for news display",
+  "image_license": "CC BY-SA 4.0",
+  "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "image_owner": "Cité de la BD; File:Exposition Super-héros & Cie. L'art des comics Marvel 2.jpg; https://commons.wikimedia.org/wiki/File:Exposition_Super-h%C3%A9ros_%26_Cie._L%27art_des_comics_Marvel_2.jpg; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); Converted and resized for news display",
+  "image_photographer": "Cité de la BD",
+  "image_provider_page": "https://commons.wikimedia.org/wiki/File:Exposition_Super-h%C3%A9ros_%26_Cie._L%27art_des_comics_Marvel_2.jpg",
+  "derived_from": {
+    "source_sha256": "ab68b011a11985eb6658486805d0443e3683db3c60980ff612e52ec9d833d2e3",
+    "transform": "webp_800"
+  }
+}

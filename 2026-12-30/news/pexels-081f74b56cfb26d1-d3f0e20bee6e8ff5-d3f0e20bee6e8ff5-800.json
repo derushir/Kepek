@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/smartphone-displaying-stock-market-chart-28682348/",
+    "creator": "StockRadars Co.,"
+  },
+  "image_owner": "StockRadars Co.,",
+  "image_photographer": "StockRadars Co.,",
+  "derived_from": {
+    "source_sha256": "d3f0e20bee6e8ff5daebffa978463c93c4850c5af8ca42ae77116256ebc20950",
+    "transform": "webp_800"
+  }
+}

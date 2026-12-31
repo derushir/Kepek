@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/brown-leopard-on-chain-link-fence-594400/",
+    "creator": "Photo Collections"
+  },
+  "image_owner": "Photo Collections",
+  "image_photographer": "Photo Collections",
+  "derived_from": {
+    "source_sha256": "d851f3d18d0eab19ef19a40ed0fb08fc572237dc1fd6f5b9d7dbdc529cad491b",
+    "transform": "webp_800"
+  }
+}

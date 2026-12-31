@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/elderly-vendor-selling-lottery-tickets-on-street-41144120/",
+    "creator": "Ekam Juneja"
+  },
+  "image_owner": "Ekam Juneja",
+  "image_photographer": "Ekam Juneja",
+  "derived_from": {
+    "source_sha256": "bd30b04e5c2d3d745a866eb79caeb886d1ba06189748d2d1da8354f896b491bb",
+    "transform": "webp_800"
+  }
+}

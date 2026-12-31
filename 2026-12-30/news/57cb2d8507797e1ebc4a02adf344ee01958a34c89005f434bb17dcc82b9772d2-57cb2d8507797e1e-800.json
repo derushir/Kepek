@@ -1,0 +1,15 @@
+{
+  "image_origin": "pixabay",
+  "free_stock_license": {
+    "provider": "pixabay",
+    "source_page": "https://pixabay.com/photos/books-reading-series-narnia-1141911/",
+    "asset_url": "https://pixabay.com/get/gd7e06e6d1f9ca8f49674cb2731d2d2e5a4af98d8f12aca4e89215963636cbbfe1e8c844b507f7c4d474efcbac18966589fe3d8c2c6ffb15158d0932b443d32f9_1280.jpg",
+    "creator": "MorningbirdPhoto"
+  },
+  "image_owner": "MorningbirdPhoto",
+  "image_photographer": "MorningbirdPhoto",
+  "derived_from": {
+    "source_sha256": "57cb2d8507797e1ebc4a02adf344ee01958a34c89005f434bb17dcc82b9772d2",
+    "transform": "webp_800"
+  }
+}

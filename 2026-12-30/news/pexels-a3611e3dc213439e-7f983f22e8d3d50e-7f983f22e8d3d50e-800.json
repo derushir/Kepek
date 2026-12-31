@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/rooftops-with-solar-panels-under-cloudy-sky-20782341/",
+    "creator": "Ana Morales"
+  },
+  "image_owner": "Ana Morales",
+  "image_photographer": "Ana Morales",
+  "derived_from": {
+    "source_sha256": "7f983f22e8d3d50e742392b08eeb905b93096dcedb8f8a96ea2063ed307a257f",
+    "transform": "webp_800"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/a-close-up-shot-of-a-map-6664694/",
+    "creator": "Sonny Sixteen"
+  },
+  "image_owner": "Sonny Sixteen",
+  "image_photographer": "Sonny Sixteen",
+  "derived_from": {
+    "source_sha256": "d4bd704bb575e35a22439e6ccf034844c9df5e2ef95d4453edba6d36a3515158",
+    "transform": "webp_800"
+  }
+}

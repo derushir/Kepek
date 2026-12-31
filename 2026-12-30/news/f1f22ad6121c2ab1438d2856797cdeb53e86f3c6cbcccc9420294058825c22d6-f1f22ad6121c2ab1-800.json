@@ -1,0 +1,25 @@
+{
+  "image_origin": "wikimedia",
+  "wikimedia_commons": {
+    "title": "File:Fishing_boat_Nørre_Vorupør_2012-11-18_cropped.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Fishing_boat_N%C3%B8rre_Vorup%C3%B8r_2012-11-18_cropped.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Fishing_boat_N%C3%B8rre_Vorup%C3%B8r_2012-11-18_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Slaunger",
+    "attribution": "Slaunger",
+    "credit": "Slaunger",
+    "attribution_required": true,
+    "changes": "Converted and resized for news display"
+  },
+  "image_credit": "Slaunger; File:Fishing_boat_Nørre_Vorupør_2012-11-18_cropped.jpg; https://commons.wikimedia.org/wiki/File:Fishing_boat_N%C3%B8rre_Vorup%C3%B8r_2012-11-18_cropped.jpg; CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/); Converted and resized for news display",
+  "image_license": "CC BY-SA 3.0",
+  "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "image_owner": "Slaunger; File:Fishing_boat_Nørre_Vorupør_2012-11-18_cropped.jpg; https://commons.wikimedia.org/wiki/File:Fishing_boat_N%C3%B8rre_Vorup%C3%B8r_2012-11-18_cropped.jpg; CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/); Converted and resized for news display",
+  "image_photographer": "Slaunger",
+  "image_provider_page": "https://commons.wikimedia.org/wiki/File:Fishing_boat_N%C3%B8rre_Vorup%C3%B8r_2012-11-18_cropped.jpg",
+  "derived_from": {
+    "source_sha256": "f1f22ad6121c2ab1438d2856797cdeb53e86f3c6cbcccc9420294058825c22d6",
+    "transform": "webp_800"
+  }
+}

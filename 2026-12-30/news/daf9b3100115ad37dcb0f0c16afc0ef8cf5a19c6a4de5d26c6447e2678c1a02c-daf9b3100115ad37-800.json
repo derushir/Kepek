@@ -1,0 +1,14 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/professional-video-camera-setup-in-auditorium-34516669/",
+    "creator": "Caleb Oquendo"
+  },
+  "image_owner": "Caleb Oquendo",
+  "image_photographer": "Caleb Oquendo",
+  "derived_from": {
+    "source_sha256": "daf9b3100115ad37dcb0f0c16afc0ef8cf5a19c6a4de5d26c6447e2678c1a02c",
+    "transform": "webp_800"
+  }
+}

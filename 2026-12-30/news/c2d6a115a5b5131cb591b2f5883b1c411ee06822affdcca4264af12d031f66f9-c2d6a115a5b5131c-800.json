@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/patient-talking-while-lying-down-on-a-hospital-bed-6129152/",
+    "asset_url": "https://images.pexels.com/photos/6129152/pexels-photo-6129152.jpeg",
+    "creator": "RDNE Stock project"
+  },
+  "image_owner": "RDNE Stock project",
+  "image_photographer": "RDNE Stock project",
+  "derived_from": {
+    "source_sha256": "c2d6a115a5b5131cb591b2f5883b1c411ee06822affdcca4264af12d031f66f9",
+    "transform": "webp_800"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/us-capitol-building-in-washington-d-c-41482401/",
+    "creator": "Lex Van den Herik"
+  },
+  "image_owner": "Lex Van den Herik",
+  "image_photographer": "Lex Van den Herik",
+  "derived_from": {
+    "source_sha256": "9d4998d3ff4740c34704ba9f7bbe930f1bc6ff92aa3c2267e551401644928758",
+    "transform": "webp_800"
+  }
+}

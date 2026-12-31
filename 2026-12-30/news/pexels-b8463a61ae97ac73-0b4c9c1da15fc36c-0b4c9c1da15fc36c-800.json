@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/closeup-of-cars-in-traffic-12090822/",
+    "creator": "Nenyasha Manzvera"
+  },
+  "image_owner": "Nenyasha Manzvera",
+  "image_photographer": "Nenyasha Manzvera",
+  "derived_from": {
+    "source_sha256": "0b4c9c1da15fc36c0d0e3de727f0dec51be4990767fd56bed203508dfef6a5d4",
+    "transform": "webp_800"
+  }
+}

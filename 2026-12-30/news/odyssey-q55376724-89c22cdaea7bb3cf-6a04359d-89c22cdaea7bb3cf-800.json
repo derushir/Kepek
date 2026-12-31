@@ -1,0 +1,42 @@
+{
+  "image_origin": "wikimedia",
+  "wikimedia_commons": {
+    "title": "File:Magnavox-Odyssey-Console-Set.jpg",
+    "is_p18": false,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Magnavox-Odyssey-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Magnavox-Odyssey-Console-Set.jpg/1920px-Magnavox-Odyssey-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5800,
+    "height": 2940,
+    "mime": "image/jpeg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Magnavox-Odyssey-Console-Set.jpg",
+    "attribution": "Evan-Amos",
+    "attribution_required": false,
+    "changes": "Converted and resized for news display",
+    "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+    "artist": "Evan-Amos",
+    "categories": "Taken with Nikon D7100|Magnavox Odyssey|Self-published work|Featured pictures on Wikipedia, English|PD-self|Featured pictures on Wikipedia, Persian|Evan Amos|Files with Assessments template missing SDC Commons no value quality assessment|Home game consoles on white background",
+    "description": "The Magnavox Odyssey, the very first video game console.  Released in 1972, the Odyssey was a simple and crude device that generated shapes on the television that could be controlled and interacted with.  It only produced black and white graphics and had no sound, but was limited to only using discrete components like diodes and transistors.  It was replaced in 1975 with the Magnavox Odyssey series, a line of dedicated Pong consoles. An original Magnavox Odyssey and one of its two accompanying game controllers. eine Magnavox Odyssey mit einem der zwei dazugehörigen Gamecontroller",
+    "quality_score": 1050,
+    "capture_date": "2015-05-22",
+    "file_captions": {
+      "en": "An original Magnavox Odyssey and one of its two accompanying game controllers",
+      "de": "eine Magnavox Odyssey mit einem der zwei dazugehörigen Gamecontroller"
+    },
+    "depicts": [
+      "Q8076",
+      "Q744987"
+    ]
+  },
+  "image_credit": "Archív fotó (2015-05-22) · Evan-Amos",
+  "image_license": "Public domain",
+  "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "image_owner": "Evan-Amos; File:Magnavox-Odyssey-Console-Set.jpg; https://commons.wikimedia.org/wiki/File:Magnavox-Odyssey-Console-Set.jpg; Public domain (https://creativecommons.org/publicdomain/mark/1.0/); Converted and resized for news display",
+  "image_photographer": "Evan-Amos",
+  "image_provider_page": "https://commons.wikimedia.org/wiki/File:Magnavox-Odyssey-Console-Set.jpg",
+  "derived_from": {
+    "source_sha256": "89c22cdaea7bb3cfcd5b9643acdefadceeaa51b712dc44dd2f2f0aa06328ca4c",
+    "transform": "webp_800"
+  }
+}

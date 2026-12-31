@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/dynamic-financial-data-on-trading-screen-41450043/",
+    "creator": "Dan Davison"
+  },
+  "image_owner": "Dan Davison",
+  "image_photographer": "Dan Davison",
+  "derived_from": {
+    "source_sha256": "0c8eeb140354c0a87cd42c19911df9068af1d74d7a346da9ff185841869a5030",
+    "transform": "webp_800"
+  }
+}
