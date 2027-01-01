@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/fireworks-to-celebrate-new-years-eve-22361403/",
+    "creator": "Jens Mahnke"
+  },
+  "image_owner": "Jens Mahnke",
+  "image_photographer": "Jens Mahnke",
+  "derived_from": {
+    "source_sha256": "99f50163c026d838dd5db18a43c7f5599e63d8834397e7932639c0ee6863c03d",
+    "transform": "webp_800"
+  }
+}
