@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/a-home-insurance-policy-7736032/",
+    "creator": "Mikhail Nilov"
+  },
+  "image_owner": "Mikhail Nilov",
+  "image_photographer": "Mikhail Nilov",
+  "derived_from": {
+    "source_sha256": "52368d1b846d0b46f25cfee842a605a3fd3c92fe9b4921a409b6fbdaef08b153",
+    "transform": "webp_800"
+  }
+}

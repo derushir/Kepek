@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/bride-holding-bouquet-of-white-orchids-30191032/",
+    "asset_url": "https://images.pexels.com/photos/30191032/pexels-photo-30191032.jpeg",
+    "creator": "Bruno Mattos"
+  },
+  "image_owner": "Bruno Mattos",
+  "image_photographer": "Bruno Mattos",
+  "derived_from": {
+    "source_sha256": "44c4af686f9ad11275ec2e03294cf4af8f5f173dec71409c8709a20a0166d083",
+    "transform": "webp_800"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/selective-focus-photo-of-dell-motherboard-1432669/",
+    "creator": "Pok Rie"
+  },
+  "image_owner": "Pok Rie",
+  "image_photographer": "Pok Rie",
+  "derived_from": {
+    "source_sha256": "c2333be725ef301029b339dab0347b929064570f8017fc145b4adec2e83c186f",
+    "transform": "webp_800"
+  }
+}

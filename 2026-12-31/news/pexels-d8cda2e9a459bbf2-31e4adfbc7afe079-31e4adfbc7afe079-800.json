@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/a-typewriter-with-the-words-digital-detox-written-on-it-18500701/",
+    "creator": "Markus Winkler"
+  },
+  "image_owner": "Markus Winkler",
+  "image_photographer": "Markus Winkler",
+  "derived_from": {
+    "source_sha256": "31e4adfbc7afe079974b140c35185908a9493a3db7774913a63363835f026468",
+    "transform": "webp_800"
+  }
+}

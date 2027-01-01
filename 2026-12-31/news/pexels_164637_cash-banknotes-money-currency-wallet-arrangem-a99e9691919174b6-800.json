@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/brown-leather-bifold-wallet-with-banknotes-sticking-out-164637/",
+    "asset_url": "https://images.pexels.com/photos/164637/pexels-photo-164637.jpeg",
+    "creator": "Pixabay"
+  },
+  "image_owner": "Pixabay",
+  "image_photographer": "Pixabay",
+  "derived_from": {
+    "source_sha256": "a99e9691919174b6438e1ded20d7ddb955fef68bc177a2905b80c00ed6ad0335",
+    "transform": "webp_800"
+  }
+}

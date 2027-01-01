@@ -1,0 +1,15 @@
+{
+  "image_origin": "unsplash",
+  "free_stock_license": {
+    "provider": "unsplash",
+    "source_page": "https://unsplash.com/photos/children-playing-with-toys-in-a-bright-room-4UFIg9htJgE",
+    "asset_url": "https://images.unsplash.com/photo-1761208663763-c4d30657c910?ixid=M3wxMDU3MjA1fDB8MXxzZWFyY2h8MTh8fGRheWNhcmV8ZW58MXwwfHx8MTc5NzE4NDkwM3ww&ixlib=rb-4.1.0&w=1600&fit=max&fm=jpg&q=85",
+    "creator": "Rewired Digital"
+  },
+  "image_owner": "Rewired Digital",
+  "image_photographer": "Rewired Digital",
+  "derived_from": {
+    "source_sha256": "1a30a5b2f5b40767068328972db928ed60fd554a85e75725c2eeec8be657b76e",
+    "transform": "webp_800"
+  }
+}

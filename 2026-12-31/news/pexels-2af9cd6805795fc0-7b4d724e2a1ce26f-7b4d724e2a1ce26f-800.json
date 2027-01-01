@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/a-purple-chart-on-a-computer-screen-7109291/",
+    "creator": "Tiger Lily"
+  },
+  "image_owner": "Tiger Lily",
+  "image_photographer": "Tiger Lily",
+  "derived_from": {
+    "source_sha256": "7b4d724e2a1ce26feb75910270ade2fdd5676516bedd45a12770679a29cc6fbd",
+    "transform": "webp_800"
+  }
+}

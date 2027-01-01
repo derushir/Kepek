@@ -1,0 +1,43 @@
+{
+  "image_origin": "wikimedia",
+  "wikimedia_commons": {
+    "title": "File:Pete Hegseth Official Portrait.jpg",
+    "is_p18": false,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Pete_Hegseth_Official_Portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Pete_Hegseth_Official_Portrait.jpg/1920px-Pete_Hegseth_Official_Portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4007,
+    "height": 5185,
+    "mime": "image/jpeg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Pete_Hegseth_Official_Portrait.jpg",
+    "attribution": "U.S. Department of Defense",
+    "attribution_required": false,
+    "changes": "Converted and resized for news display",
+    "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/\">https://www.defense.gov/About/Biographies/Biography/Article/4040890/hon-pete-hegseth/</a>",
+    "artist": "U.S. Department of Defense",
+    "categories": "PD US Military|Images with extracted images|Files uploaded by RandomUserGuy1738|Taken with Nikon Z 8|Photographs by Chad J. McNeeley|United States photographs taken on 2025-01-27|Pete Hegseth in January 2025|Official portraits of Pete Hegseth|Taken with Nikkor Z 58mm f/0.95 S Noct",
+    "description": "Official portrait of Secretary of Defense, Pete Hegseth",
+    "quality_score": 990,
+    "capture_date": "2025-01-27",
+    "file_captions": {
+      "en": "Official portrait of Secretary of Defense, Pete Hegseth"
+    },
+    "depicts": [
+      "Q82955",
+      "Q330963",
+      "Q735015",
+      "Q2518691"
+    ]
+  },
+  "image_credit": "Archív fotó (2025-01-27) · U.S. Department of Defense",
+  "image_license": "Public domain",
+  "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "image_owner": "U.S. Department of Defense; File:Pete Hegseth Official Portrait.jpg; https://commons.wikimedia.org/wiki/File:Pete_Hegseth_Official_Portrait.jpg; Public domain (https://creativecommons.org/publicdomain/mark/1.0/); Converted and resized for news display",
+  "image_photographer": "U.S. Department of Defense",
+  "image_provider_page": "https://commons.wikimedia.org/wiki/File:Pete_Hegseth_Official_Portrait.jpg",
+  "derived_from": {
+    "source_sha256": "d928c48e16f476a5b21c5ad20b2e58b7e084cbab33735095c0d3066306946fcf",
+    "transform": "webp_800"
+  }
+}

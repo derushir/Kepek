@@ -1,0 +1,34 @@
+{
+  "image_origin": "wikimedia",
+  "wikimedia_commons": {
+    "title": "File:Manchester United v Tottenham Hotspur, 12 March 2022 (05).jpg",
+    "is_p18": true,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Manchester_United_v_Tottenham_Hotspur%2C_12_March_2022_%2805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Manchester_United_v_Tottenham_Hotspur%2C_12_March_2022_%2805%29.jpg/1920px-Manchester_United_v_Tottenham_Hotspur%2C_12_March_2022_%2805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2400,
+    "height": 1920,
+    "mime": "image/jpeg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Manchester_United_v_Tottenham_Hotspur,_12_March_2022_(05).jpg",
+    "attribution": "Ardfern",
+    "attribution_required": true,
+    "changes": "Converted and resized for news display",
+    "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+    "artist": "Ardfern",
+    "categories": "Self-published work|Manchester United v Tottenham Hotspur, 12 March 2022",
+    "description": "Manchester United v Tottenham Hotspur (3-2), Premier League, Old Trafford, Metropolitan Borough of Trafford, Greater Manchester, England, 12 March 2022",
+    "quality_score": 1230,
+    "capture_date": "2022-03-12"
+  },
+  "image_credit": "Archív fotó (2022-03-12) · Ardfern; File:Manchester United v Tottenham Hotspur, 12 March 2022 (05).jpg; https://commons.wikimedia.org/wiki/File:Manchester_United_v_Tottenham_Hotspur,_12_March_2022_(05).jpg; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); Converted and resized for news display",
+  "image_license": "CC BY-SA 4.0",
+  "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "image_owner": "Ardfern; File:Manchester United v Tottenham Hotspur, 12 March 2022 (05).jpg; https://commons.wikimedia.org/wiki/File:Manchester_United_v_Tottenham_Hotspur,_12_March_2022_(05).jpg; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); Converted and resized for news display",
+  "image_photographer": "Ardfern",
+  "image_provider_page": "https://commons.wikimedia.org/wiki/File:Manchester_United_v_Tottenham_Hotspur,_12_March_2022_(05).jpg",
+  "derived_from": {
+    "source_sha256": "87fcbe8d052dad3e9e57f8fee8adc7a6e23365fbffd8036cc9ab68440c685f5f",
+    "transform": "webp_800"
+  }
+}

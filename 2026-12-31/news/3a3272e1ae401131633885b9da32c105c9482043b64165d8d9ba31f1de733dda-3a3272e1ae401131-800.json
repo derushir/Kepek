@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/close-up-of-audio-mixing-console-40213228/",
+    "asset_url": "https://images.pexels.com/photos/40213228/pexels-photo-40213228.jpeg",
+    "creator": "Manish M"
+  },
+  "image_owner": "Manish M",
+  "image_photographer": "Manish M",
+  "derived_from": {
+    "source_sha256": "3a3272e1ae401131633885b9da32c105c9482043b64165d8d9ba31f1de733dda",
+    "transform": "webp_800"
+  }
+}

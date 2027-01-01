@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/the-ruins-of-an-ancient-building-in-turkey-28243405/",
+    "asset_url": "https://images.pexels.com/photos/28243405/pexels-photo-28243405.jpeg",
+    "creator": "Mete Kaan Özdilek"
+  },
+  "image_owner": "Mete Kaan Özdilek",
+  "image_photographer": "Mete Kaan Özdilek",
+  "derived_from": {
+    "source_sha256": "9acb5074e8251e840e9386664e906716a2e1b64f8c7016d4de1ca2b64032d9d5",
+    "transform": "webp_800"
+  }
+}

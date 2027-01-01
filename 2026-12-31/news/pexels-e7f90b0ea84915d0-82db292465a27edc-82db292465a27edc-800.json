@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/band-doing-a-performance-8512613/",
+    "creator": "Big Bag Films"
+  },
+  "image_owner": "Big Bag Films",
+  "image_photographer": "Big Bag Films",
+  "derived_from": {
+    "source_sha256": "82db292465a27edc477f651b9bf97ba853c3a876a63c50121eeac596151d7a4e",
+    "transform": "webp_800"
+  }
+}

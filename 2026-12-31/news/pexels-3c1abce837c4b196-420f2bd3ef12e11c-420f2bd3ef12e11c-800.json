@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/new-years-party-symbols-10667499/",
+    "creator": "Alexas Fotos"
+  },
+  "image_owner": "Alexas Fotos",
+  "image_photographer": "Alexas Fotos",
+  "derived_from": {
+    "source_sha256": "420f2bd3ef12e11cfb8a018e62afe60f8224221dc4c591855a0ea437ecd6ee1c",
+    "transform": "webp_800"
+  }
+}

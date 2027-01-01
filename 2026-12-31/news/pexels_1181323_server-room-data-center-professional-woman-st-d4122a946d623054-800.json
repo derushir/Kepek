@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/woman-standing-near-wall-1181323/",
+    "asset_url": "https://images.pexels.com/photos/1181323/pexels-photo-1181323.jpeg",
+    "creator": "Christina Morillo"
+  },
+  "image_owner": "Christina Morillo",
+  "image_photographer": "Christina Morillo",
+  "derived_from": {
+    "source_sha256": "d4122a946d623054f2710aaad0ca74099cf7127326e15dff74321d5fcff4f818",
+    "transform": "webp_800"
+  }
+}

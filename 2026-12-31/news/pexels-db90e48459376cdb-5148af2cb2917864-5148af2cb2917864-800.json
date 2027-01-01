@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/pink-nintendo-3ds-1367036/",
+    "creator": "Diana ✨"
+  },
+  "image_owner": "Diana ✨",
+  "image_photographer": "Diana ✨",
+  "derived_from": {
+    "source_sha256": "5148af2cb29178645c50ab7b386de2fc219970fad54c19319c47fe43ab54ebb9",
+    "transform": "webp_800"
+  }
+}

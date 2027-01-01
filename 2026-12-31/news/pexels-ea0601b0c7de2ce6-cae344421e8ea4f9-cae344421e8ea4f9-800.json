@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/codes-on-screen-9951077/",
+    "creator": "Tibe De Kort"
+  },
+  "image_owner": "Tibe De Kort",
+  "image_photographer": "Tibe De Kort",
+  "derived_from": {
+    "source_sha256": "cae344421e8ea4f98470a6c86e6cd5bc435bfe5903c89c801e140a075fb82968",
+    "transform": "webp_800"
+  }
+}
