@@ -1,0 +1,15 @@
+{
+  "image_source": "pixabay",
+  "image_origin": "pixabay",
+  "free_stock_license": {
+    "provider": "pixabay",
+    "source_page": "https://pixabay.com/photos/football-stadium-grass-soccer-434380/",
+    "creator": "Timbertopper (Pixabay)"
+  },
+  "image_owner": "Timbertopper (Pixabay)",
+  "image_photographer": "Timbertopper (Pixabay)",
+  "derived_from": {
+    "source_sha256": "f209246a28b86b8c855ba30a7b67704b5690993f2b3b6140cef89569a5ffac68",
+    "transform": "webp_800"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/a-monk-sitting-on-wooden-chair-praying-8710828/",
+    "asset_url": "https://images.pexels.com/photos/8710828/pexels-photo-8710828.jpeg",
+    "creator": "RDNE Stock project"
+  },
+  "image_owner": "RDNE Stock project",
+  "image_photographer": "RDNE Stock project",
+  "derived_from": {
+    "source_sha256": "50f36e2690112f4af70963dc456a9154e4d59986d7484f091354e24d586a0685",
+    "transform": "webp_800"
+  }
+}

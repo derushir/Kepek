@@ -1,0 +1,33 @@
+{
+  "image_origin": "wikimedia",
+  "wikimedia_commons": {
+    "title": "File:Kesha AMAs 2019 (cropped).png",
+    "is_p18": true,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Kesha_AMAs_2019_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumburl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Kesha_AMAs_2019_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 498,
+    "height": 686,
+    "mime": "image/png",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Kesha_AMAs_2019_(cropped).png",
+    "attribution": "Cosmopolitan UK",
+    "attribution_required": true,
+    "changes": "Converted and resized for news display",
+    "credit": "<bdi lang=\"en\" dir=\"ltr\"><a href=\"//commons.wikimedia.org/wiki/Commons:YouTube_files\" title=\"Commons:YouTube files\">YouTube</a>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.youtube.com/watch?v=Z6S9PA7EpV8\"><bdi lang=\"\">The Best Outfits At The 2019 American Music Awards | Cosmopolitan UK]</bdi></a> – View/save archived versions on <a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/*/https://www.youtube.com/watch?v=Z6S9PA7EpV8\">archive.org</a></bdi><br><a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20191210005246/https://www.youtube.com/watch?v=Z6S9PA7EpV8\">(See specific archived version)</a>",
+    "artist": "cosmopolitanuk",
+    "categories": "Personality rights warning|Files from external sources with reviewed licenses|2019 American Music Awards|Extracted images|Kesha in 2019|Images from YouTube|Still images from videos by Cosmopolitan UK|Still images of YouTube videos",
+    "description": "Kesha at The 2019 American Music Awards red carpet",
+    "quality_score": 1072
+  },
+  "image_credit": "Cosmopolitan UK; File:Kesha AMAs 2019 (cropped).png; https://commons.wikimedia.org/wiki/File:Kesha_AMAs_2019_(cropped).png; CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/); Converted and resized for news display",
+  "image_license": "CC BY 3.0",
+  "image_license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "image_owner": "Cosmopolitan UK; File:Kesha AMAs 2019 (cropped).png; https://commons.wikimedia.org/wiki/File:Kesha_AMAs_2019_(cropped).png; CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/); Converted and resized for news display",
+  "image_photographer": "cosmopolitanuk",
+  "image_provider_page": "https://commons.wikimedia.org/wiki/File:Kesha_AMAs_2019_(cropped).png",
+  "derived_from": {
+    "source_sha256": "48e8f060c15ce8606784288a5d6831d05677936e861ab37c984a591a38cba13e",
+    "transform": "webp_800"
+  }
+}

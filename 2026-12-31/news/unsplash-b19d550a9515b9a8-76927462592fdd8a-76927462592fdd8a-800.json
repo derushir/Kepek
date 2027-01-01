@@ -1,0 +1,15 @@
+{
+  "image_source": "unsplash",
+  "image_origin": "unsplash",
+  "free_stock_license": {
+    "provider": "unsplash",
+    "source_page": "https://unsplash.com/photos/sPuRJjxTANI",
+    "creator": "Arham Saeed (Unsplash)"
+  },
+  "image_owner": "Arham Saeed (Unsplash)",
+  "image_photographer": "Arham Saeed (Unsplash)",
+  "derived_from": {
+    "source_sha256": "76927462592fdd8ac70296d20381ec4e480c28e6c43478ea01b8406c3ff52910",
+    "transform": "webp_800"
+  }
+}

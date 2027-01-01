@@ -1,0 +1,15 @@
+{
+  "image_source": "pixabay",
+  "image_origin": "pixabay",
+  "free_stock_license": {
+    "provider": "pixabay",
+    "source_page": "https://pixabay.com/photos/hotel-room-bed-pillows-room-hotel-1447201/",
+    "creator": "Olichel (Pixabay)"
+  },
+  "image_owner": "Olichel (Pixabay)",
+  "image_photographer": "Olichel (Pixabay)",
+  "derived_from": {
+    "source_sha256": "00316d6cd5cf68dba2411e301e01072a194dd05480c855cbd73a07aefdf05f3d",
+    "transform": "webp_800"
+  }
+}

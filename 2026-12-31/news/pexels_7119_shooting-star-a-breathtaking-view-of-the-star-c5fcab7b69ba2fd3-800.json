@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/milky-way-stars-universe-7119/",
+    "asset_url": "https://images.pexels.com/photos/7119/night-clouds-trees-milky-way.jpg",
+    "creator": "Free Nature Stock"
+  },
+  "image_owner": "Free Nature Stock",
+  "image_photographer": "Free Nature Stock",
+  "derived_from": {
+    "source_sha256": "c5fcab7b69ba2fd37cc76bdf60ad0a2e7a15b5fa1eb5a8bba51a1250dea9828b",
+    "transform": "webp_800"
+  }
+}

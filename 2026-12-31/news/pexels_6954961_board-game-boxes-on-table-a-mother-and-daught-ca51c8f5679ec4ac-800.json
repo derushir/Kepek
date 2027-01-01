@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/mother-and-daughter-playing-at-a-table-6954961/",
+    "asset_url": "https://images.pexels.com/photos/6954961/pexels-photo-6954961.jpeg",
+    "creator": "kaboompics"
+  },
+  "image_owner": "kaboompics",
+  "image_photographer": "kaboompics",
+  "derived_from": {
+    "source_sha256": "ca51c8f5679ec4ac6257ec90562727198df9302eb2600c74dfe7b4e6af1801f1",
+    "transform": "webp_800"
+  }
+}

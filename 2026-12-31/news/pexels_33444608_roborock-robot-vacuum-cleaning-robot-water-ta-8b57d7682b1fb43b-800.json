@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/cleaning-robot-accessory-on-vibrant-background-33444608/",
+    "asset_url": "https://images.pexels.com/photos/33444608/pexels-photo-33444608.jpeg",
+    "creator": "Andrey Matveev"
+  },
+  "image_owner": "Andrey Matveev",
+  "image_photographer": "Andrey Matveev",
+  "derived_from": {
+    "source_sha256": "8b57d7682b1fb43b46826afcef16c8431b631df42682560a8610af0333d34b66",
+    "transform": "webp_800"
+  }
+}

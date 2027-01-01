@@ -1,0 +1,15 @@
+{
+  "image_source": "unsplash",
+  "image_origin": "unsplash",
+  "free_stock_license": {
+    "provider": "unsplash",
+    "source_page": "https://unsplash.com/photos/R95OXDKr6nk",
+    "creator": "JF Martin (Unsplash)"
+  },
+  "image_owner": "JF Martin (Unsplash)",
+  "image_photographer": "JF Martin (Unsplash)",
+  "derived_from": {
+    "source_sha256": "31ef46b704831af387e82a22aac17754629c37fce51bc6897ec33a4232032c04",
+    "transform": "webp_800"
+  }
+}

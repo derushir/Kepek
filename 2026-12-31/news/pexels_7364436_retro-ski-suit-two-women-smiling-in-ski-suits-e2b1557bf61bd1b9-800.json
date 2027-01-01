@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/women-wearing-makeup-in-ski-suits-holding-skis-7364436/",
+    "asset_url": "https://images.pexels.com/photos/7364436/pexels-photo-7364436.jpeg",
+    "creator": "cottonbro studio"
+  },
+  "image_owner": "cottonbro studio",
+  "image_photographer": "cottonbro studio",
+  "derived_from": {
+    "source_sha256": "e2b1557bf61bd1b93f5489644f8fb438e0cc44238e3603025614cbdf8b36e4bd",
+    "transform": "webp_800"
+  }
+}

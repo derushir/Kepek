@@ -1,0 +1,16 @@
+{
+  "image_source": "pixabay",
+  "image_origin": "pixabay",
+  "free_stock_license": {
+    "provider": "pixabay",
+    "source_page": "https://pixabay.com/photos/lentil-soup-lenses-stew-food-3738547/",
+    "asset_url": "https://pixabay.com/get/g16ad095c83d2a5ce607ae45433c6f50f0338dd18084631c7193e9bdd3708e3a20cf5c63f6063f0629458f7b386d198abd12f0d29e4b0714fae454e10927017cb_1280.jpg",
+    "creator": "mygraphx"
+  },
+  "image_owner": "mygraphx",
+  "image_photographer": "mygraphx",
+  "derived_from": {
+    "source_sha256": "ab4aea8da318de0bd6ee6843d255eeb9a5d6aa61b5380d902408cbb7e09d7b29",
+    "transform": "webp_800"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "image_origin": "wikimedia",
+  "wikimedia_commons": {
+    "title": "File:Red Alert 3 girls on Igromir 2008 (3011742871).jpg",
+    "is_p18": false,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Red_Alert_3_girls_on_Igromir_2008_%283011742871%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Red_Alert_3_girls_on_Igromir_2008_%283011742871%29.jpg/1920px-Red_Alert_3_girls_on_Igromir_2008_%283011742871%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3599,
+    "height": 2376,
+    "mime": "image/jpeg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Red_Alert_3_girls_on_Igromir_2008_(3011742871).jpg",
+    "attribution": "Sergey Galyonkin from Raleigh, USA",
+    "attribution_required": true,
+    "changes": "Converted and resized for news display",
+    "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/sergesegal/3011742871/\">Red Alert 3 girls on Igromir 2008</a>",
+    "artist": "Sergey Galyonkin from Raleigh, USA",
+    "categories": "Command & Conquer: Red Alert 3|Moscow photographs taken on 2008-11-06|Flickr images reviewed by FlickreviewR 2|IgroMir 2008|Promotional models at video game trade shows|Files from Sergiy Galyonkin Flickr stream",
+    "description": "Red Alert 3 girls on Igromir 2008",
+    "quality_score": 850
+  },
+  "image_credit": "Sergey Galyonkin from Raleigh, USA; File:Red Alert 3 girls on Igromir 2008 (3011742871).jpg; https://commons.wikimedia.org/wiki/File:Red_Alert_3_girls_on_Igromir_2008_(3011742871).jpg; CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/); Converted and resized for news display",
+  "image_license": "CC BY-SA 2.0",
+  "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "image_owner": "Sergey Galyonkin from Raleigh, USA; File:Red Alert 3 girls on Igromir 2008 (3011742871).jpg; https://commons.wikimedia.org/wiki/File:Red_Alert_3_girls_on_Igromir_2008_(3011742871).jpg; CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/); Converted and resized for news display",
+  "image_photographer": "Sergey Galyonkin from Raleigh, USA",
+  "image_provider_page": "https://commons.wikimedia.org/wiki/File:Red_Alert_3_girls_on_Igromir_2008_(3011742871).jpg",
+  "derived_from": {
+    "source_sha256": "58c75e7f41838e5b35de87e25825ca7f42d60a1a06c4dfce62968c8aa559e00b",
+    "transform": "webp_800"
+  }
+}
