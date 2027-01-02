@@ -1,0 +1,14 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/puddle-of-water-on-the-road-14216445/",
+    "creator": "Connor Scott McManus"
+  },
+  "image_owner": "Connor Scott McManus",
+  "image_photographer": "Connor Scott McManus",
+  "derived_from": {
+    "source_sha256": "8870554e0107809e4b59ad14f181292bb65347e7f1304a743992cdff7559c332",
+    "transform": "webp_800"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/yellow-drink-in-a-martini-glass-16444387/",
+    "asset_url": "https://images.pexels.com/photos/16444387/pexels-photo-16444387.jpeg",
+    "creator": "Dextar Studio ™"
+  },
+  "image_owner": "Dextar Studio ™",
+  "image_photographer": "Dextar Studio ™",
+  "derived_from": {
+    "source_sha256": "6e7c8b5c023b756cb77ed9c12f08c78a03f7c9942343297ec6cad497c59ef99e",
+    "transform": "webp_800"
+  }
+}
