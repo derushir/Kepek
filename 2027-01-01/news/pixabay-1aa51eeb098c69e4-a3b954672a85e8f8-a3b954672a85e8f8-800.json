@@ -1,0 +1,15 @@
+{
+  "image_source": "pixabay",
+  "image_origin": "pixabay",
+  "free_stock_license": {
+    "provider": "pixabay",
+    "source_page": "https://pixabay.com/photos/computer-artificial-intelligence-ai-7718729/",
+    "creator": "Alexandra_Koch (Pixabay)"
+  },
+  "image_owner": "Alexandra_Koch (Pixabay)",
+  "image_photographer": "Alexandra_Koch (Pixabay)",
+  "derived_from": {
+    "source_sha256": "a3b954672a85e8f801c2bcbb37dcf08b40dad9614b1c0743b4a36d716291f063",
+    "transform": "webp_800"
+  }
+}

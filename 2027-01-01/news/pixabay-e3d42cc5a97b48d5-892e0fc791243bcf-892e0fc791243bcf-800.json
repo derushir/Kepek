@@ -1,0 +1,15 @@
+{
+  "image_source": "pixabay",
+  "image_origin": "pixabay",
+  "free_stock_license": {
+    "provider": "pixabay",
+    "source_page": "https://pixabay.com/photos/microphone-music-rec-studio-shure-7495739/",
+    "creator": "melojordan94 (Pixabay)"
+  },
+  "image_owner": "melojordan94 (Pixabay)",
+  "image_photographer": "melojordan94 (Pixabay)",
+  "derived_from": {
+    "source_sha256": "892e0fc791243bcfab9bee8492558062c43d56f51293f8956310b0f299efd26c",
+    "transform": "webp_800"
+  }
+}

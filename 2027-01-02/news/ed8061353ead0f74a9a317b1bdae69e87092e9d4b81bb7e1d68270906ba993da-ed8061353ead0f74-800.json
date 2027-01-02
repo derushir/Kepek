@@ -1,0 +1,15 @@
+{
+  "image_origin": "unsplash",
+  "free_stock_license": {
+    "provider": "unsplash",
+    "source_page": "https://unsplash.com/photos/a-smartphone-is-showing-an-ai-assistants-interface-L_ABvr0KxgU",
+    "asset_url": "https://images.unsplash.com/photo-1746608943132-065d1d4b3c5d?ixid=M3wxMDU3MjA1fDB8MXxzZWFyY2h8MXx8c21hcnRwaG9uZSUyMEFJJTIwYXNzaXN0YW50fGVufDF8MHx8fDE3OTgxMzA5NjR8MA&ixlib=rb-4.1.0&w=1600&fit=max&fm=jpg&q=85",
+    "creator": "Zulfugar Karimov"
+  },
+  "image_owner": "Zulfugar Karimov",
+  "image_photographer": "Zulfugar Karimov",
+  "derived_from": {
+    "source_sha256": "ed8061353ead0f74a9a317b1bdae69e87092e9d4b81bb7e1d68270906ba993da",
+    "transform": "webp_800"
+  }
+}

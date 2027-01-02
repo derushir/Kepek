@@ -1,0 +1,15 @@
+{
+  "image_source": "pexels",
+  "image_origin": "pexels",
+  "free_stock_license": {
+    "provider": "pexels",
+    "source_page": "https://www.pexels.com/photo/chongqing-skyline-at-night-with-reflections-35439723/",
+    "creator": "++ LiN"
+  },
+  "image_owner": "++ LiN",
+  "image_photographer": "++ LiN",
+  "derived_from": {
+    "source_sha256": "266301593841b5840d67073a84cc2c3101eff2a301d9ce21cb2ba78d9cd5bee5",
+    "transform": "webp_800"
+  }
+}

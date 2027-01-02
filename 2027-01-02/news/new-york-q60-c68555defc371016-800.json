@@ -1,0 +1,33 @@
+{
+  "image_origin": "wikimedia",
+  "wikimedia_commons": {
+    "title": "File:NYC Downtown Manhattan Skyline seen from Paulus Hook 2019-12-20 IMG 7347 FRD (cropped).jpg",
+    "is_p18": true,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/NYC_Downtown_Manhattan_Skyline_seen_from_Paulus_Hook_2019-12-20_IMG_7347_FRD_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/NYC_Downtown_Manhattan_Skyline_seen_from_Paulus_Hook_2019-12-20_IMG_7347_FRD_%28cropped%29.jpg/1920px-NYC_Downtown_Manhattan_Skyline_seen_from_Paulus_Hook_2019-12-20_IMG_7347_FRD_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3869,
+    "height": 1551,
+    "mime": "image/jpeg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_page": "https://commons.wikimedia.org/wiki/File:NYC_Downtown_Manhattan_Skyline_seen_from_Paulus_Hook_2019-12-20_IMG_7347_FRD_(cropped).jpg",
+    "attribution": "Fred Hsu on en.wikipedia",
+    "attribution_required": true,
+    "changes": "Converted and resized for news display",
+    "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+    "artist": "Fred Hsu on en.wikipedia",
+    "categories": "GFDL|Paulus Hook|License migration redundant|New York City photographs taken on 2019-12-20|Self-published work|Files by User:Fredhsu from en.wikipedia|Extracted images|FoP-United States|Lower Manhattan skylines|Golden hour in New York City",
+    "description": "Downtown <a href=\"https://en.wikipedia.org/wiki/Manhattan\" class=\"extiw\" title=\"wikipedia:Manhattan\">Manhattan</a> Skyline seen from <a href=\"https://en.wikipedia.org/wiki/Paulus_Hook\" class=\"extiw\" title=\"wikipedia:Paulus Hook\">Paulus Hook</a> showing various ferry services departing the Battery Park City ferry terminal, and helicopters flying above the city.",
+    "quality_score": 1080
+  },
+  "image_credit": "Fred Hsu on en.wikipedia; File:NYC Downtown Manhattan Skyline seen from Paulus Hook 2019-12-20 IMG 7347 FRD (cropped).jpg; https://commons.wikimedia.org/wiki/File:NYC_Downtown_Manhattan_Skyline_seen_from_Paulus_Hook_2019-12-20_IMG_7347_FRD_(cropped).jpg; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); Converted and resized for news display",
+  "image_license": "CC BY-SA 4.0",
+  "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "image_owner": "Fred Hsu on en.wikipedia; File:NYC Downtown Manhattan Skyline seen from Paulus Hook 2019-12-20 IMG 7347 FRD (cropped).jpg; https://commons.wikimedia.org/wiki/File:NYC_Downtown_Manhattan_Skyline_seen_from_Paulus_Hook_2019-12-20_IMG_7347_FRD_(cropped).jpg; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); Converted and resized for news display",
+  "image_photographer": "Fred Hsu on en.wikipedia",
+  "image_provider_page": "https://commons.wikimedia.org/wiki/File:NYC_Downtown_Manhattan_Skyline_seen_from_Paulus_Hook_2019-12-20_IMG_7347_FRD_(cropped).jpg",
+  "derived_from": {
+    "source_sha256": "c68555defc3710160d719373107173d1e3a4170c8087ef4b6176dc293f85a012",
+    "transform": "webp_800"
+  }
+}
